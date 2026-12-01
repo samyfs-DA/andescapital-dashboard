@@ -283,6 +283,12 @@ Esto permite observar **si los clientes vuelven a comprar y comparar cohortes en
 - Los clientes adquiridos en las cohortes de **maduras (meses 10 a 15)** muestran mayor recurrencia.
 - Las ventas muestran un crecimiento de ***11.14%*** YoY.
 
+
+Se adjuntan archivos en caso de que se desee replicar el escenario en su equipo de cómputo con Power BI:
+ - dim_clientes.csv
+ - dim_propiedades.csv
+ - hecho_ventas_propiedades.csv
+ - Andes_Capital_dashboard.pbix
 **Recomendaciones estratégicas**
 - Priorizar la comercialización de propiedades tipo **Casa**.
 - Fortalecer el canal de ventas **Corredor** que presenta mayor participación en el revenue.
