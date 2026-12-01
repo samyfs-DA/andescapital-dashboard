@@ -222,8 +222,10 @@ Muestra **el desempeño general del negocio**.
 
 <img width="1253" height="707" alt="image" src="https://github.com/user-attachments/assets/e8b6477a-de24-41ec-8a36-43be4c8ad6e1" />
 
+<br>
 <img width="1250" height="702" alt="08_01_andescapital_overview" src="https://github.com/user-attachments/assets/4f6ede85-fbd8-41d0-98f6-0400db8050bc" />
 
+<br>
 
 
 #### **2️⃣ Análisis Comercial**
@@ -239,13 +241,16 @@ Permite analizar **qué productos, canales y clientes generan más ingresos**.
   - Cantidad Ventas
   - Ticket Promedio
 
+<br>
 
-  <img width="1250" height="702" alt="image" src="https://github.com/user-attachments/assets/6a81d702-1bb8-4218-923c-ac416b4fa444" />
+<img width="1250" height="702" alt="image" src="https://github.com/user-attachments/assets/6a81d702-1bb8-4218-923c-ac416b4fa444" />
 
-  <img width="1247" height="702" alt="08_02_andesaapital_analisiscomercial" src="https://github.com/user-attachments/assets/0c23d78a-b4f4-43e5-bf33-87f2e347c688" />
+<br>
+<img width="1247" height="702" alt="08_02_andesaapital_analisiscomercial" src="https://github.com/user-attachments/assets/0c23d78a-b4f4-43e5-bf33-87f2e347c688" />
 
 Se usa **tooltips con medidas de participación (%)**.
 
+<br>
 
 #### **3️⃣ Análisis de Cohortes**
 
@@ -259,11 +264,14 @@ Permite analizar **recurrencia de clientes**.
 
 Esto permite observar **si los clientes vuelven a comprar y comparar cohortes en el tiempo**.
 
+<br>
 
 <img width="1253" height="705" alt="image" src="https://github.com/user-attachments/assets/d8700f9e-0878-4c58-9c43-211afbb9d73b" />
 
+<br>
 <img width="1247" height="702" alt="08_03_andescapital_cohorte" src="https://github.com/user-attachments/assets/be3ee502-966d-4ad7-8c59-bf9d8a612350" />
 
+<br>
 
 ## **📝 6. Resumen Ejecutivo**
 
