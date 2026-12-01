@@ -206,8 +206,6 @@ Estos cálculos permiten construir una **matriz de cohortes** donde:
 
 El dashboard contiene las siguientes páginas.
 
-
-
 #### **1️⃣ Overview Ejecutivo**
 
 Muestra **el desempeño general del negocio**.
@@ -220,6 +218,7 @@ Muestra **el desempeño general del negocio**.
 - **Tendencia de ventas en el tiempo**
 - **Ingresos o ventas por ciudad**
 - **Crecimiento Year over Year (YoY)**
+
 
 <img width="1253" height="707" alt="image" src="https://github.com/user-attachments/assets/e8b6477a-de24-41ec-8a36-43be4c8ad6e1" />
 
@@ -240,6 +239,7 @@ Permite analizar **qué productos, canales y clientes generan más ingresos**.
   - Cantidad Ventas
   - Ticket Promedio
 
+
   <img width="1250" height="702" alt="image" src="https://github.com/user-attachments/assets/6a81d702-1bb8-4218-923c-ac416b4fa444" />
 
   <img width="1247" height="702" alt="08_02_andesaapital_analisiscomercial" src="https://github.com/user-attachments/assets/0c23d78a-b4f4-43e5-bf33-87f2e347c688" />
@@ -259,9 +259,11 @@ Permite analizar **recurrencia de clientes**.
 
 Esto permite observar **si los clientes vuelven a comprar y comparar cohortes en el tiempo**.
 
+
 <img width="1253" height="705" alt="image" src="https://github.com/user-attachments/assets/d8700f9e-0878-4c58-9c43-211afbb9d73b" />
 
 <img width="1247" height="702" alt="08_03_andescapital_cohorte" src="https://github.com/user-attachments/assets/be3ee502-966d-4ad7-8c59-bf9d8a612350" />
+
 
 ## **📝 6. Resumen Ejecutivo**
 
